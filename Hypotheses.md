@@ -37,7 +37,7 @@ We will know we are right when:
 -------
 
 We believe that
-- Creating a way for capturing assets for our case studies as we do our workWill:
+- Creating a way for capturing assets for our case studies as we do our work
 
 Will lower the barrier to entry for Tomorrow staff to create case studies
 
