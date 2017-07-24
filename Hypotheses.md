@@ -6,7 +6,7 @@ We believe that
 - Showing success stories about how we've solved problems
 - Showing what it looks like to work with us ("look at how awesome it is to work with us" "we had a great partnership with this client, and we had a lot of fun doing it")
 
-Will get people exited about working with us
+Will get people excited about working with us
 
 We will know that we are right when
 - We show potential clients our site and they can easily see how we might work together
